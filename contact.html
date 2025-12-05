@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - CIS Club</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <img src="Cis_club_logo.png" alt="CIS Club Logo" class="logo-img" />
+          </div>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="members.html" class="nav-link">Join</a></li>
+            <li><a href="resources.html" class="nav-link">Resources</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            <li><a href="login.html" class="nav-link btn-login">Login</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section
+      class="page-header"
+      style="
+        background-color: #58504A;
+      "
+    >
+      <div class="page-header-content">
+        <h1>Contact Us</h1>
+        <p>Get in Touch with CIS Club</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-wrapper">
+          <!-- Contact Information -->
+          <div class="contact-info">
+            <h2>Get in Touch</h2>
+            <p>
+              Have questions or want to connect with us? We'd love to hear from
+              you. Reach out through any of the methods below or fill out the
+              contact form.
+            </p>
+
+            <div class="info-items">
+              <div class="info-item">
+                <h3><i class="fas fa-envelope"></i> Email</h3>
+                <p><a href="mailto:info@cisclub.edu">info@cisclub.edu</a></p>
+                <p>
+                  <a href="mailto:events@cisclub.edu">events@cisclub.edu</a>
+                </p>
+              </div>
+
+              <div class="info-item">
+                <h3><i class="fas fa-phone"></i> Phone</h3>
+                <p><a href="tel:+15551234567">(555) 123-4567</a></p>
+                <p>Monday - Friday, 9AM - 5PM</p>
+              </div>
+
+              <div class="info-item">
+                <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
+                <p>Tech Building, Room 301</p>
+                <p>University Campus</p>
+              </div>
+
+              <div class="info-item">
+                <h3><i class="fas fa-clock"></i> Office Hours</h3>
+                <p>Monday - Wednesday: 2PM - 5PM</p>
+                <p>Thursday - Friday: 1PM - 4PM</p>
+              </div>
+
+              <div class="info-item">
+                <h3><i class="fas fa-globe"></i> Follow Us</h3>
+                <ul class="social-links">
+                  <li>
+                    <a href="#facebook"
+                      ><i class="fab fa-facebook"></i> Facebook</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#twitter"
+                      ><i class="fab fa-twitter"></i> Twitter</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#instagram"
+                      ><i class="fab fa-instagram"></i> Instagram</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#linkedin"
+                      ><i class="fab fa-linkedin"></i> LinkedIn</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper">
+            <h2>Send us a Message</h2>
+            <form id="contact-form" class="form" novalidate>
+              <div class="form-group">
+                <label for="contact-name"
+                  >Full Name <span class="required">*</span></label
+                >
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  required
+                  aria-required="true"
+                />
+                <span class="error-message" id="error-contact-name"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email"
+                  >Email Address <span class="required">*</span></label
+                >
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  required
+                  aria-required="true"
+                />
+                <span class="error-message" id="error-contact-email"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject"
+                  >Subject <span class="required">*</span></label
+                >
+                <select
+                  id="contact-subject"
+                  name="subject"
+                  required
+                  aria-required="true"
+                >
+                  <option value="">-- Select Subject --</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="events">Events & Workshops</option>
+                  <option value="membership">Membership Questions</option>
+                  <option value="sponsorship">Sponsorship</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="error-message" id="error-contact-subject"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-phone">Phone Number</label>
+                <input type="tel" id="contact-phone" name="phone" />
+                <span class="error-message" id="error-contact-phone"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message"
+                  >Message <span class="required">*</span></label
+                >
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="6"
+                  required
+                  aria-required="true"
+                  placeholder="Please type your message here..."
+                ></textarea>
+                <span class="error-message" id="error-contact-message"></span>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" name="copy" id="contact-copy" /> Send
+                  me a copy of this message
+                </label>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                  Send Message
+                </button>
+                <button type="reset" class="btn btn-secondary">Clear</button>
+              </div>
+            </form>
+            <div id="contact-form-message" class="form-message"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+      ⬆
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <ul class="social-links">
+              <li><a href="#facebook" aria-label="Facebook">Facebook</a></li>
+              <li><a href="#twitter" aria-label="Twitter">Twitter</a></li>
+              <li><a href="#instagram" aria-label="Instagram">Instagram</a></li>
+              <li><a href="#linkedin" aria-label="LinkedIn">LinkedIn</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: info@cisclub.edu</p>
+            <p>Phone: (555) 123-4567</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 CIS Club. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - CIS Club</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <img src="Cis_club_logo.png" alt="CIS Club Logo" class="logo-img" />
+          </div>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="members.html" class="nav-link">Join</a></li>
+            <li><a href="resources.html" class="nav-link">Resources</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li>
+              <a href="login.html" class="nav-link btn-login active">Login</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Auth Container -->
+    <section class="auth-section">
+      <div class="auth-container">
+        <div class="auth-left">
+          <div class="auth-welcome">
+            <h1>Welcome Back</h1>
+            <p>
+              Join thousands of CIS Club members building the future of
+              technology
+            </p>
+            <p class="auth-subtitle">
+              Don't have an account?
+              <a href="signup.html" class="link-primary">Sign up here</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="auth-right">
+          <div class="auth-form-wrapper">
+            <h2>Login to Your Account</h2>
+            <form id="login-form" class="form" novalidate>
+              <div class="form-group">
+                <label for="login-email"
+                  >Email Address <span class="required">*</span></label
+                >
+                <input
+                  type="email"
+                  id="login-email"
+                  name="email"
+                  required
+                  aria-required="true"
+                  placeholder="your@email.com"
+                />
+                <span class="error-message" id="error-login-email"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="login-password"
+                  >Password <span class="required">*</span></label
+                >
+                <div class="password-input-group">
+                  <input
+                    type="password"
+                    id="login-password"
+                    name="password"
+                    required
+                    aria-required="true"
+                    placeholder="Enter your password"
+                  />
+                  <button
+                    type="button"
+                    class="toggle-password"
+                    id="toggle-password"
+                    aria-label="Toggle password visibility"
+                  >
+                    👁
+                  </button>
+                </div>
+                <span class="error-message" id="error-login-password"></span>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" name="remember" id="remember" />
+                  Remember me
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                Login
+              </button>
+            </form>
+
+            <div class="form-divider">
+              <span>or</span>
+            </div>
+
+            <div class="social-login">
+              <button
+                class="social-btn facebook"
+                aria-label="Login with Facebook"
+              >
+                <i class="fab fa-facebook-f"></i>
+                <span>Facebook</span>
+              </button>
+              <button class="social-btn google" aria-label="Login with Google">
+                <i class="fab fa-google"></i>
+                <span>Google</span>
+              </button>
+              <button class="social-btn github" aria-label="Login with GitHub">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+              </button>
+            </div>
+
+            <p class="forgot-password">
+              <a href="#forgot" class="link-primary">Forgot your password?</a>
+            </p>
+
+            <div id="login-form-message" class="form-message"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+      ⬆
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <ul class="social-links">
+              <li>
+                <a href="#facebook" aria-label="Facebook"
+                  ><i class="fab fa-facebook"></i> Facebook</a
+                >
+              </li>
+              <li>
+                <a href="#twitter" aria-label="Twitter"
+                  ><i class="fab fa-twitter"></i> Twitter</a
+                >
+              </li>
+              <li>
+                <a href="#instagram" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i> Instagram</a
+                >
+              </li>
+              <li>
+                <a href="#linkedin" aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin"></i> LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p><i class="fas fa-envelope"></i> Email: info@cisclub.edu</p>
+            <p><i class="fas fa-phone"></i> Phone: (555) 123-4567</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 CIS Club. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

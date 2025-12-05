@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events - CIS Club</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <img src="Cis_club_logo.png" alt="CIS Club Logo" class="logo-img" />
+          </div>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="events.html" class="nav-link active">Events</a></li>
+            <li><a href="members.html" class="nav-link">Join</a></li>
+            <li><a href="resources.html" class="nav-link">Resources</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="login.html" class="nav-link btn-login">Login</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section
+      class="page-header"
+      style="
+        background-color: #58504A;
+      "
+    >
+      <div class="page-header-content">
+        <h1>Events</h1>
+        <p>Upcoming Workshops, Hackathons & Networking Events</p>
+      </div>
+    </section>
+
+    <!-- Events Filter -->
+    <section class="events-filter-section">
+      <div class="container">
+        <h2>Filter Events</h2>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">
+            All Events
+          </button>
+          <button class="filter-btn" data-filter="workshop">Workshops</button>
+          <button class="filter-btn" data-filter="hackathon">Hackathons</button>
+          <button class="filter-btn" data-filter="networking">
+            Networking
+          </button>
+          <button class="filter-btn" data-filter="competition">
+            Competition
+          </button>
+        </div>
+        <div class="search-box">
+          <input
+            type="text"
+            id="event-search"
+            placeholder="Search events by name..."
+            aria-label="Search events"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Events Grid -->
+    <section class="events-section">
+      <div class="container">
+        <div class="events-grid" id="events-grid">
+          <!-- Event 1 -->
+          <article class="event-card" data-category="workshop">
+            <div
+              class="event-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=300&fit=crop');
+              "
+            ></div>
+            <div class="event-info">
+              <span class="event-category">Workshop</span>
+              <h3>Web Development Workshop</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> December 15, 2025
+              </p>
+              <p class="event-location">
+                <i class="fas fa-map-marker-alt"></i> Room 301, Tech Building
+              </p>
+              <p class="event-description">
+                Learn responsive web design using HTML5, CSS3, and JavaScript.
+                Perfect for beginners and intermediate developers.
+              </p>
+              <a href="event-detail.html?id=1" class="btn btn-small"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Event 2 -->
+          <article class="event-card" data-category="hackathon">
+            <div
+              class="event-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop');
+              "
+            ></div>
+            <div class="event-info">
+              <span class="event-category">Hackathon</span>
+              <h3>24-Hour Hackathon 2025</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> January 20-21, 2026
+              </p>
+              <p class="event-location">
+                <i class="fas fa-map-marker-alt"></i> Tech Hub, Campus Center
+              </p>
+              <p class="event-description">
+                Join us for an exciting 24-hour coding challenge. Form teams,
+                build amazing projects, and win prizes!
+              </p>
+              <a href="event-detail.html?id=2" class="btn btn-small"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Event 3 -->
+          <article class="event-card" data-category="networking">
+            <div
+              class="event-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop');
+              "
+            ></div>
+            <div class="event-info">
+              <span class="event-category">Networking</span>
+              <h3>Tech Industry Mixer</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> December 20, 2025
+              </p>
+              <p class="event-location">
+                <i class="fas fa-map-marker-alt"></i> Auditorium
+              </p>
+              <p class="event-description">
+                Network with professionals from leading tech companies. Great
+                opportunity for internship and job discussions.
+              </p>
+              <a href="event-detail.html?id=3" class="btn btn-small"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Event 4 -->
+          <article class="event-card" data-category="workshop">
+            <div
+              class="event-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=300&fit=crop');
+              "
+            ></div>
+            <div class="event-info">
+              <span class="event-category">Workshop</span>
+              <h3>Python for Data Science</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> January 10, 2026
+              </p>
+              <p class="event-location">
+                <i class="fas fa-map-marker-alt"></i> Lab 102
+              </p>
+              <p class="event-description">
+                Explore Python libraries for data analysis including pandas,
+                numpy, and matplotlib. Intermediate level recommended.
+              </p>
+              <a href="event-detail.html?id=4" class="btn btn-small"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Event 5 -->
+          <article class="event-card" data-category="competition">
+            <div
+              class="event-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop');
+              "
+            ></div>
+            <div class="event-info">
+              <span class="event-category">Competition</span>
+              <h3>Code Golf Challenge</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> January 25, 2026
+              </p>
+              <p class="event-location">
+                <i class="fas fa-map-marker-alt"></i> Computer Lab
+              </p>
+              <p class="event-description">
+                Write the shortest code to solve algorithmic problems. Speed and
+                efficiency matter! Great prizes await winners.
+              </p>
+              <a href="event-detail.html?id=5" class="btn btn-small"
+                >View Details</a
+              >
+            </div>
+          </article>
+
+          <!-- Event 6 -->
+          <article class="event-card" data-category="networking">
+            <div
+              class="event-image"
+              style="
+                background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop');
+              "
+            ></div>
+            <div class="event-info">
+              <span class="event-category">Networking</span>
+              <h3>Alumni Success Stories</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> February 5, 2026
+              </p>
+              <p class="event-location">
+                <i class="fas fa-map-marker-alt"></i> Main Hall
+              </p>
+              <p class="event-description">
+                Hear from successful alumni who launched their careers in tech.
+                Q&A and networking session included.
+              </p>
+              <a href="event-detail.html?id=6" class="btn btn-small"
+                >View Details</a
+              >
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Events Section -->
+    <section class="featured-events-section">
+      <div class="container">
+        <h2>Our Featured Events</h2>
+        <div class="featured-events-grid">
+          <!-- Event 1: AI Fest -->
+          <article class="featured-event-card">
+            <div
+              class="featured-event-image"
+              style="background-image: url('All image/Ai Fest.jpg')"
+            ></div>
+            <div class="featured-event-content">
+              <h3>AI Fest</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> Coming Soon
+              </p>
+              <p class="event-description">
+                Experience the cutting-edge world of Artificial Intelligence! 
+                Join us for an exciting festival featuring AI demonstrations, 
+                expert talks, hands-on workshops, and networking opportunities. 
+                Learn about machine learning, deep learning, and real-world AI 
+                applications. Perfect for beginners and advanced learners alike.
+              </p>
+              <a href="event-detail.html" class="btn btn-small">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Event 2: Fun with Code -->
+          <article class="featured-event-card">
+            <div
+              class="featured-event-image"
+              style="background-image: url('All image/Fun with code.jpg')"
+            ></div>
+            <div class="featured-event-content">
+              <h3>Fun with Code</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> Coming Soon
+              </p>
+              <p class="event-description">
+                Programming is more fun when you do it together! This interactive 
+                session combines coding challenges, group projects, and friendly 
+                competitions. Whether you're a beginner or an experienced developer, 
+                you'll enjoy solving problems, learning new techniques, and building 
+                cool projects with your peers.
+              </p>
+              <a href="event-detail.html" class="btn btn-small">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Event 3: Fustal Tournament -->
+          <article class="featured-event-card">
+            <div
+              class="featured-event-image"
+              style="background-image: url('All image/Fustal Tournament.jpg')"
+            ></div>
+            <div class="featured-event-content">
+              <h3>Fustal Tournament</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> Coming Soon
+              </p>
+              <p class="event-description">
+                Get ready for an exciting sports event! The CIS Club Fustal 
+                Tournament brings together teams for competitive matches, teamwork, 
+                and camaraderie. Whether you're a team captain or a sports enthusiast, 
+                join us for thrilling games, great company, and unforgettable memories. 
+                Register your team now!
+              </p>
+              <a href="event-detail.html" class="btn btn-small">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Event 4: Him Uthsob -->
+          <article class="featured-event-card">
+            <div
+              class="featured-event-image"
+              style="background-image: url('All image/Him uthsob.jpg')"
+            ></div>
+            <div class="featured-event-content">
+              <h3>Him Uthsob</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> Coming Soon
+              </p>
+              <p class="event-description">
+                Celebrate our vibrant culture and heritage! This cultural event 
+                showcases performances, traditional displays, and cultural 
+                demonstrations. Join us in a festive atmosphere filled with music, 
+                dance, and celebration. It's a wonderful opportunity to connect with 
+                our community and appreciate the diversity within our club.
+              </p>
+              <a href="event-detail.html" class="btn btn-small">Learn More</a>
+            </div>
+          </article>
+
+          <!-- Event 5: Meet the Alumni -->
+          <article class="featured-event-card">
+            <div
+              class="featured-event-image"
+              style="background-image: url('All image/Meet the alumni.jpg')"
+            ></div>
+            <div class="featured-event-content">
+              <h3>Meet the Alumni</h3>
+              <p class="event-date">
+                <i class="fas fa-calendar"></i> Coming Soon
+              </p>
+              <p class="event-description">
+                Connect with our successful alumni and learn from their experiences! 
+                This networking event brings together past members who have gone on to 
+                thriving careers in technology and business. Gain insights into career 
+                paths, industry trends, and professional growth. Network with mentors 
+                and discover exciting opportunities for your future.
+              </p>
+              <a href="event-detail.html" class="btn btn-small">Learn More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <ul class="social-links">
+              <li>
+                <a href="#facebook" aria-label="Facebook"
+                  ><i class="fab fa-facebook"></i> Facebook</a
+                >
+              </li>
+              <li>
+                <a href="#twitter" aria-label="Twitter"
+                  ><i class="fab fa-twitter"></i> Twitter</a
+                >
+              </li>
+              <li>
+                <a href="#instagram" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i> Instagram</a
+                >
+              </li>
+              <li>
+                <a href="#linkedin" aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin"></i> LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p><i class="fas fa-envelope"></i> Email: info@cisclub.edu</p>
+            <p><i class="fas fa-phone"></i> Phone: (555) 123-4567</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 CIS Club. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

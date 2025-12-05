@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery - CIS Club</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <img src="Cis_club_logo.png" alt="CIS Club Logo" class="logo-img" />
+          </div>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="members.html" class="nav-link">Join</a></li>
+            <li><a href="resources.html" class="nav-link">Resources</a></li>
+            <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="login.html" class="nav-link btn-login">Login</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section
+      class="page-header"
+      style="
+        background-color: #58504A;
+      "
+    >
+      <div class="page-header-content">
+        <h1>Gallery</h1>
+        <p>Moments from Our Club Activities</p>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+      <div class="container">
+        <h2>Club Activities & Events</h2>
+        <p class="gallery-description">
+          Explore memories from our workshops, hackathons, networking events,
+          and team activities. Click any image to view it in full screen.
+        </p>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <div class="gallery-item" onclick="openLightbox('All image/A1.JPG')">
+            <img src="All image/A1.JPG" alt="A1" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/a2.JPG')">
+            <img src="All image/a2.JPG" alt="a2" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/a3.JPG')">
+            <img src="All image/a3.JPG" alt="a3" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/a4.JPG')">
+            <img src="All image/a4.JPG" alt="a4" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/a5.JPG')">
+            <img src="All image/a5.JPG" alt="a5" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Ai Fest.jpg')">
+            <img src="All image/Ai Fest.jpg" alt="Ai Fest" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/FarukSir.jpg')">
+            <img src="All image/FarukSir.jpg" alt="FarukSir" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Fun with code.jpg')">
+            <img src="All image/Fun with code.jpg" alt="Fun with code" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Fustal Tournament.jpg')">
+            <img src="All image/Fustal Tournament.jpg" alt="Fustal Tournament" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g1.jpg')">
+            <img src="All image/g1.jpg" alt="g1" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g2.jpg')">
+            <img src="All image/g2.jpg" alt="g2" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g3.jpg')">
+            <img src="All image/g3.jpg" alt="g3" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g4.jpg')">
+            <img src="All image/g4.jpg" alt="g4" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g5.jpg')">
+            <img src="All image/g5.jpg" alt="g5" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g6.jpg')">
+            <img src="All image/g6.jpg" alt="g6" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g7.jpg')">
+            <img src="All image/g7.jpg" alt="g7" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g8.jpg')">
+            <img src="All image/g8.jpg" alt="g8" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g9.jpg')">
+            <img src="All image/g9.jpg" alt="g9" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g10.jpg')">
+            <img src="All image/g10.jpg" alt="g10" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g11.jpg')">
+            <img src="All image/g11.jpg" alt="g11" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g12.jpg')">
+            <img src="All image/g12.jpg" alt="g12" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g13.jpg')">
+            <img src="All image/g13.jpg" alt="g13" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/g14.jpg')">
+            <img src="All image/g14.jpg" alt="g14" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/head.team1.jpg')">
+            <img src="All image/head.team1.jpg" alt="head team1" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/HeadSir.jpg')">
+            <img src="All image/HeadSir.jpg" alt="HeadSir" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Him uthsob.jpg')">
+            <img src="All image/Him uthsob.jpg" alt="Him uthsob" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Home1.jpg')">
+            <img src="All image/Home1.jpg" alt="Home1" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/israfilSir.jpg')">
+            <img src="All image/israfilSir.jpg" alt="israfilSir" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/israfilSir.team3.jpg')">
+            <img src="All image/israfilSir.team3.jpg" alt="israfilSir team3" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/kaderSir.jpg')">
+            <img src="All image/kaderSir.jpg" alt="kaderSir" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick='openLightbox("All image/maam.team2.jpg")'>
+            <img src="All image/maam.team2.jpg" alt="maam team2" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/main1.jpg')">
+            <img src="All image/main1.jpg" alt="main1" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Main2.jpg')">
+            <img src="All image/Main2.jpg" alt="Main2" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Main3.jpg')">
+            <img src="All image/Main3.jpg" alt="Main3" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Main4.sport.jpg')">
+            <img src="All image/Main4.sport.jpg" alt="Main4 sport" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Main5.sport.jpg')">
+            <img src="All image/Main5.sport.jpg" alt="Main5 sport" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Main6.culture.jpg')">
+            <img src="All image/Main6.culture.jpg" alt="Main6 culture" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/Meet the alumni.jpg')">
+            <img src="All image/Meet the alumni.jpg" alt="Meet the alumni" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/mehediSir.jpg')">
+            <img src="All image/mehediSir.jpg" alt="mehediSir" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/MehediSir.team4.jpg')">
+            <img src="All image/MehediSir.team4.jpg" alt="MehediSir team4" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team5.jpg')">
+            <img src="All image/team5.jpg" alt="team5" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team6.jpg')">
+            <img src="All image/team6.jpg" alt="team6" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team7.jpg')">
+            <img src="All image/team7.jpg" alt="team7" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team8.jpg')">
+            <img src="All image/team8.jpg" alt="team8" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team9.jpg')">
+            <img src="All image/team9.jpg" alt="team9" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team10.jpg')">
+            <img src="All image/team10.jpg" alt="team10" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team11.jpg')">
+            <img src="All image/team11.jpg" alt="team11" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team12.jpg')">
+            <img src="All image/team12.jpg" alt="team12" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team13.jpg')">
+            <img src="All image/team13.jpg" alt="team13" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team14.jpg')">
+            <img src="All image/team14.jpg" alt="team14" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team15.jpg')">
+            <img src="All image/team15.jpg" alt="team15" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team16.jpg')">
+            <img src="All image/team16.jpg" alt="team16" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team17.jpg')">
+            <img src="All image/team17.jpg" alt="team17" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team18.jpg')">
+            <img src="All image/team18.jpg" alt="team18" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team19.jpg')">
+            <img src="All image/team19.jpg" alt="team19" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team20.jpg')">
+            <img src="All image/team20.jpg" alt="team20" loading="lazy" />
+          </div>
+          <div class="gallery-item" onclick="openLightbox('All image/team21.jpg')">
+            <img src="All image/team21.jpg" alt="team21" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+      <span class="lightbox-close" id="lightbox-close">&times;</span>
+      <img class="lightbox-image" id="lightbox-image" src="" alt="Gallery image" />
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+      ⬆
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <ul class="social-links">
+              <li>
+                <a href="#facebook" aria-label="Facebook"
+                  ><i class="fab fa-facebook"></i> Facebook</a
+                >
+              </li>
+              <li>
+                <a href="#twitter" aria-label="Twitter"
+                  ><i class="fab fa-twitter"></i> Twitter</a
+                >
+              </li>
+              <li>
+                <a href="#instagram" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i> Instagram</a
+                >
+              </li>
+              <li>
+                <a href="#linkedin" aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin"></i> LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p><i class="fas fa-envelope"></i> Email: info@cisclub.edu</p>
+            <p><i class="fas fa-phone"></i> Phone: (555) 123-4567</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 CIS Club. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+      // Lightbox functionality
+      function initLightbox() {
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightbox-image');
+        const lightboxClose = document.getElementById('lightbox-close');
+
+        if (!lightbox || !lightboxImage) {
+          console.error('Lightbox elements not found');
+          return;
+        }
+
+        // Open lightbox function - make it global
+        window.openLightbox = function(imageSrc) {
+          lightboxImage.src = imageSrc;
+          lightbox.classList.add('show');
+          lightbox.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+        };
+
+        // Close lightbox function - make it global
+        window.closeLightbox = function() {
+          lightbox.classList.remove('show');
+          lightbox.style.display = 'none';
+          document.body.style.overflow = 'auto';
+          lightboxImage.src = '';
+        };
+
+        // Close button event
+        lightboxClose.onclick = function(e) {
+          e.stopPropagation();
+          window.closeLightbox();
+        };
+
+        // Close on background click
+        lightbox.onclick = function(e) {
+          if (e.target === this) {
+            window.closeLightbox();
+          }
+        };
+
+        // Close on Escape key
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape' && lightbox.classList.contains('show')) {
+            window.closeLightbox();
+          }
+        });
+
+        // Prevent closing when clicking image
+        lightboxImage.onclick = function(e) {
+          e.stopPropagation();
+        };
+      }
+
+      // Initialize when DOM is ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initLightbox);
+      } else {
+        initLightbox();
+      }
+    </script>
+  </body>
+</html>

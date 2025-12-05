@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Details - CIS Club</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <img src="Cis_club_logo.png" alt="CIS Club Logo" class="logo-img" />
+          </div>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="events.html" class="nav-link active">Events</a></li>
+            <li><a href="members.html" class="nav-link">Join</a></li>
+            <li><a href="resources.html" class="nav-link">Resources</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="login.html" class="nav-link btn-login">Login</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb-section">
+      <div class="container">
+        <a href="index.html">Home</a> / <a href="events.html">Events</a> /
+        <span id="breadcrumb-event">Event</span>
+      </div>
+    </section>
+
+    <!-- Event Detail Section -->
+    <section class="event-detail-section">
+      <div class="container">
+        <div class="event-detail-wrapper" id="event-detail-wrapper">
+          <!-- Event detail content will be populated by JavaScript -->
+          <div class="event-detail-loading">
+            <p>Loading event details...</p>
+          </div>
+        </div>
+
+        <!-- Register Form -->
+        <section class="event-register-section">
+          <div class="event-register-container">
+            <h2>Register for This Event</h2>
+            <form id="event-register-form" class="form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="register-first-name"
+                    >First Name <span class="required">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="register-first-name"
+                    name="firstName"
+                    required
+                    aria-required="true"
+                  />
+                  <span
+                    class="error-message"
+                    id="error-register-first-name"
+                  ></span>
+                </div>
+                <div class="form-group">
+                  <label for="register-last-name"
+                    >Last Name <span class="required">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="register-last-name"
+                    name="lastName"
+                    required
+                    aria-required="true"
+                  />
+                  <span
+                    class="error-message"
+                    id="error-register-last-name"
+                  ></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="register-email"
+                  >Email Address <span class="required">*</span></label
+                >
+                <input
+                  type="email"
+                  id="register-email"
+                  name="email"
+                  required
+                  aria-required="true"
+                />
+                <span class="error-message" id="error-register-email"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="register-phone"
+                  >Phone Number <span class="required">*</span></label
+                >
+                <input
+                  type="tel"
+                  id="register-phone"
+                  name="phone"
+                  required
+                  aria-required="true"
+                />
+                <span class="error-message" id="error-register-phone"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="register-student-id"
+                  >Student ID <span class="required">*</span></label
+                >
+                <input
+                  type="text"
+                  id="register-student-id"
+                  name="studentId"
+                  required
+                  aria-required="true"
+                />
+                <span
+                  class="error-message"
+                  id="error-register-student-id"
+                ></span>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" name="newsletter" /> Add me to the
+                  newsletter
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                Register Now
+              </button>
+            </form>
+            <div id="register-form-message" class="form-message"></div>
+          </div>
+        </section>
+
+        <!-- Related Events -->
+        <section class="related-events-section">
+          <h2>Other Upcoming Events</h2>
+          <div class="events-grid" id="related-events">
+            <!-- Related events will be populated by JavaScript -->
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+      ⬆
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <ul class="social-links">
+              <li>
+                <a href="#facebook" aria-label="Facebook"
+                  ><i class="fab fa-facebook"></i> Facebook</a
+                >
+              </li>
+              <li>
+                <a href="#twitter" aria-label="Twitter"
+                  ><i class="fab fa-twitter"></i> Twitter</a
+                >
+              </li>
+              <li>
+                <a href="#instagram" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i> Instagram</a
+                >
+              </li>
+              <li>
+                <a href="#linkedin" aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin"></i> LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p><i class="fas fa-envelope"></i> Email: info@cisclub.edu</p>
+            <p><i class="fas fa-phone"></i> Phone: (555) 123-4567</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 CIS Club. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Event details data
+      const eventsData = {
+        1: {
+          title: "Web Development Workshop",
+          date: "December 15, 2025",
+          time: "2:00 PM - 5:00 PM",
+          location: "Room 301, Tech Building",
+          category: "Workshop",
+          image:
+            "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=600&fit=crop",
+          description:
+            "Join us for an intensive workshop on modern web development. Learn responsive design principles, HTML5 semantics, CSS3 styling, and JavaScript best practices. This workshop is perfect for both beginners and intermediate developers.",
+          agenda: [
+            { time: "2:00 PM", topic: "Introduction to Web Development" },
+            { time: "2:30 PM", topic: "HTML5 and Semantic Tags" },
+            { time: "3:00 PM", topic: "CSS3 and Responsive Design" },
+            { time: "3:45 PM", topic: "JavaScript Fundamentals" },
+            { time: "4:30 PM", topic: "Q&A and Networking" },
+          ],
+          capacity: 50,
+          registered: 32,
+          instructor: "Sarah Johnson",
+          requirements:
+            "Basic knowledge of HTML and CSS recommended. Bring your laptop.",
+        },
+        2: {
+          title: "24-Hour Hackathon 2025",
+          date: "January 20-21, 2026",
+          time: "All Day",
+          location: "Tech Hub, Campus Center",
+          category: "Hackathon",
+          image:
+            "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop",
+          description:
+            "Compete in a 24-hour coding challenge where you can showcase your skills and creativity. Form teams of 2-4 members and build amazing projects. There will be prizes for the top 3 teams!",
+          agenda: [
+            {
+              time: "9:00 AM - Day 1",
+              topic: "Registration and Team Formation",
+            },
+            { time: "10:00 AM - Day 1", topic: "Opening Ceremony" },
+            { time: "11:00 AM - Day 1", topic: "Hacking Begins" },
+            { time: "9:00 AM - Day 2", topic: "Final Hours" },
+            { time: "12:00 PM - Day 2", topic: "Presentations and Awards" },
+          ],
+          capacity: 100,
+          registered: 67,
+          instructor: "Michael Chen",
+          requirements:
+            "Programming experience required. Teams must have 2-4 members.",
+        },
+        3: {
+          title: "Tech Industry Mixer",
+          date: "December 20, 2025",
+          time: "5:00 PM - 8:00 PM",
+          location: "Auditorium",
+          category: "Networking",
+          image:
+            "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop",
+          description:
+            "Network with professionals from leading tech companies including Google, Microsoft, Amazon, and more. This is a great opportunity to learn about internships, full-time positions, and career advice.",
+          agenda: [
+            { time: "5:00 PM", topic: "Welcome and Light Refreshments" },
+            { time: "5:30 PM", topic: "Company Presentations" },
+            { time: "6:30 PM", topic: "Networking Session" },
+          ],
+          capacity: 150,
+          registered: 98,
+          instructor: "Emily Rodriguez",
+          requirements:
+            "Business attire recommended. Bring resumes and business cards.",
+        },
+        4: {
+          title: "Python for Data Science",
+          date: "January 10, 2026",
+          time: "3:00 PM - 5:00 PM",
+          location: "Lab 102",
+          category: "Workshop",
+          image:
+            "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=600&fit=crop",
+          description:
+            "Explore Python libraries for data analysis and visualization. Learn how to work with pandas, numpy, and matplotlib. This intermediate-level workshop covers practical data science techniques.",
+          agenda: [
+            { time: "3:00 PM", topic: "Python Basics Review" },
+            { time: "3:20 PM", topic: "NumPy and Arrays" },
+            { time: "3:50 PM", topic: "Pandas DataFrames" },
+            { time: "4:20 PM", topic: "Data Visualization" },
+          ],
+          capacity: 40,
+          registered: 28,
+          instructor: "David Park",
+          requirements: "Python programming knowledge required.",
+        },
+        5: {
+          title: "Code Golf Challenge",
+          date: "January 25, 2026",
+          time: "2:00 PM - 4:00 PM",
+          location: "Computer Lab",
+          category: "Competition",
+          image:
+            "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop",
+          description:
+            "Write the shortest code possible to solve algorithmic problems. Code Golf is about efficiency and creativity. Compete for prizes and bragging rights!",
+          agenda: [
+            { time: "2:00 PM", topic: "Introduction to Code Golf" },
+            { time: "2:15 PM", topic: "Problem 1" },
+            { time: "2:45 PM", topic: "Problem 2" },
+            { time: "3:15 PM", topic: "Problem 3" },
+            { time: "3:45 PM", topic: "Results and Prizes" },
+          ],
+          capacity: 60,
+          registered: 42,
+          instructor: "Jessica Lee",
+          requirements:
+            "Any programming language allowed. Basic algorithms knowledge helpful.",
+        },
+        6: {
+          title: "Alumni Success Stories",
+          date: "February 5, 2026",
+          time: "4:00 PM - 6:00 PM",
+          location: "Main Hall",
+          category: "Networking",
+          image:
+            "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop",
+          description:
+            "Hear inspiring stories from successful CIS Club alumni who have launched their careers in tech. Q&A session and networking opportunity with industry professionals.",
+          agenda: [
+            { time: "4:00 PM", topic: "Introduction" },
+            { time: "4:15 PM", topic: "Alumni Panel Discussion" },
+            { time: "5:15 PM", topic: "Q&A Session" },
+            { time: "5:45 PM", topic: "Informal Networking" },
+          ],
+          capacity: 100,
+          registered: 76,
+          instructor: "Alex Thompson",
+          requirements: "Open to all students. Dress professionally.",
+        },
+      };
+
+      // Load event details
+      function loadEventDetail() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const eventId = urlParams.get("id");
+        const event = eventsData[eventId];
+
+        if (!event) {
+          document.getElementById("event-detail-wrapper").innerHTML =
+            "<p>Event not found.</p>";
+          return;
+        }
+
+        // Update breadcrumb
+        document.getElementById("breadcrumb-event").textContent = event.title;
+
+        // Build HTML
+        let agendaHTML = event.agenda
+          .map(
+            (item) =>
+              `<div class="agenda-item">
+                    <strong>${item.time}</strong>: ${item.topic}
+                </div>`
+          )
+          .join("");
+
+        const html = `
+                <div class="event-detail-header">
+                    <div class="event-detail-image" style="background-image: url('${event.image}')"></div>
+                </div>
+                <div class="event-detail-content">
+                    <span class="event-category">${event.category}</span>
+                    <h1>${event.title}</h1>
+                    
+                    <div class="event-meta">
+                        <div class="meta-item">
+                            <strong>📅 Date:</strong> ${event.date}
+                        </div>
+                        <div class="meta-item">
+                            <strong>🕐 Time:</strong> ${event.time}
+                        </div>
+                        <div class="meta-item">
+                            <strong>📍 Location:</strong> ${event.location}
+                        </div>
+                        <div class="meta-item">
+                            <strong>👨‍🏫 Instructor:</strong> ${event.instructor}
+                        </div>
+                        <div class="meta-item">
+                            <strong>👥 Capacity:</strong> ${event.registered}/${event.capacity} registered
+                        </div>
+                    </div>
+
+                    <div class="event-description">
+                        <h2>About This Event</h2>
+                        <p>${event.description}</p>
+                    </div>
+
+                    <div class="event-agenda">
+                        <h2>Event Agenda</h2>
+                        ${agendaHTML}
+                    </div>
+
+                    <div class="event-requirements">
+                        <h2>Requirements</h2>
+                        <p>${event.requirements}</p>
+                    </div>
+                </div>
+            `;
+
+        document.getElementById("event-detail-wrapper").innerHTML = html;
+      }
+
+      // Register form handling
+      const registerForm = document.getElementById("event-register-form");
+      if (registerForm) {
+        registerForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+
+          // Simple validation
+          const firstName = document
+            .getElementById("register-first-name")
+            .value.trim();
+          const lastName = document
+            .getElementById("register-last-name")
+            .value.trim();
+          const email = document.getElementById("register-email").value.trim();
+          const phone = document.getElementById("register-phone").value.trim();
+          const studentId = document
+            .getElementById("register-student-id")
+            .value.trim();
+
+          if (firstName && lastName && email && phone && studentId) {
+            const messageEl = document.getElementById("register-form-message");
+            messageEl.textContent =
+              "Registration successful! Check your email for confirmation.";
+            messageEl.className = "form-message success";
+            registerForm.reset();
+
+            setTimeout(() => {
+              messageEl.textContent = "";
+              messageEl.className = "form-message";
+            }, 5000);
+          }
+        });
+      }
+
+      // Load on page load
+      document.addEventListener("DOMContentLoaded", loadEventDetail);
+    </script>
+
+    <script src="app.js"></script>
+  </body>
+</html>

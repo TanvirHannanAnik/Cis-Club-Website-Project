@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resources - CIS Club</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <img src="Cis_club_logo.png" alt="CIS Club Logo" class="logo-img" />
+          </div>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="members.html" class="nav-link">Join</a></li>
+            <li>
+              <a href="resources.html" class="nav-link active">Resources</a>
+            </li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="login.html" class="nav-link btn-login">Login</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section
+      class="page-header"
+      style="
+        background-color: #58504A;
+      "
+    >
+      <div class="page-header-content">
+        <h1>Resources</h1>
+        <p>Learning Materials, Projects & Tools</p>
+      </div>
+    </section>
+
+    <!-- Learning Resources -->
+    <section class="resources-section">
+      <div class="container">
+        <h2>Learning Resources</h2>
+        <div class="resources-grid">
+          <div class="resource-card">
+            <h3>📚 Web Development Guide</h3>
+            <p>
+              Comprehensive guide covering HTML5, CSS3, JavaScript, and
+              responsive design principles. Includes practical examples and best
+              practices.
+            </p>
+            <a href="free-resources.html" class="btn btn-small">View Resources</a>
+          </div>
+          <div class="resource-card">
+            <h3>🐍 Python Crash Course</h3>
+            <p>
+              Complete introduction to Python programming. Perfect for beginners
+              learning data science and automation.
+            </p>
+            <a href="free-resources.html" class="btn btn-small">View Resources</a>
+          </div>
+          <div class="resource-card">
+            <h3>🔒 Cybersecurity Basics</h3>
+            <p>
+              Learn about common security vulnerabilities, encryption, and best
+              practices for secure coding.
+            </p>
+            <a href="free-resources.html" class="btn btn-small">View Resources</a>
+          </div>
+          <div class="resource-card">
+            <h3>🤖 AI & Machine Learning</h3>
+            <p>
+              Introduction to machine learning concepts, popular frameworks, and
+              real-world applications.
+            </p>
+            <a href="free-resources.html" class="btn btn-small">View Resources</a>
+          </div>
+          <div class="resource-card">
+            <h3>💾 Database Design</h3>
+            <p>
+              Learn SQL, relational databases, and data modeling. Includes
+              practice queries and case studies.
+            </p>
+            <a href="free-resources.html" class="btn btn-small">View Resources</a>
+          </div>
+          <div class="resource-card">
+            <h3>🛠️ DevOps Toolkit</h3>
+            <p>
+              Docker, Kubernetes, CI/CD pipelines, and cloud deployment
+              strategies for modern applications.
+            </p>
+            <a href="free-resources.html" class="btn btn-small">View Resources</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Past Projects -->
+    <section class="projects-section">
+      <div class="container">
+        <h2>Past Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-header">
+              <h3>E-Commerce Platform</h3>
+              <span class="project-year">2024</span>
+            </div>
+            <p class="project-tech">Tech: React, Node.js, MongoDB</p>
+            <p class="project-description">
+              A full-stack e-commerce application with user authentication,
+              product catalog, shopping cart, and payment integration.
+            </p>
+            <a href="#" class="link-github">View on GitHub →</a>
+          </div>
+          <div class="project-card">
+            <div class="project-header">
+              <h3>Task Management App</h3>
+              <span class="project-year">2024</span>
+            </div>
+            <p class="project-tech">Tech: Vue.js, Firebase, Tailwind CSS</p>
+            <p class="project-description">
+              Collaborative task management tool with real-time updates, user
+              authentication, and team collaboration features.
+            </p>
+            <a href="#" class="link-github">View on GitHub →</a>
+          </div>
+          <div class="project-card">
+            <div class="project-header">
+              <h3>Weather Dashboard</h3>
+              <span class="project-year">2023</span>
+            </div>
+            <p class="project-tech">Tech: Python, Flask, OpenWeather API</p>
+            <p class="project-description">
+              Real-time weather application with location tracking, forecast
+              data, and beautiful data visualization.
+            </p>
+            <a href="#" class="link-github">View on GitHub →</a>
+          </div>
+          <div class="project-card">
+            <div class="project-header">
+              <h3>Chat Application</h3>
+              <span class="project-year">2023</span>
+            </div>
+            <p class="project-tech">Tech: Socket.io, React, Express</p>
+            <p class="project-description">
+              Real-time messaging application with multiple chat rooms, user
+              authentication, and notification system.
+            </p>
+            <a href="#" class="link-github">View on GitHub →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Useful Links -->
+    <section class="links-section">
+      <div class="container">
+        <h2>Useful Links & Tools</h2>
+        <div class="links-grid">
+          <a href="#" class="link-card">
+            <h4>Stack Overflow</h4>
+            <p>Q&A community for programmers</p>
+          </a>
+          <a href="#" class="link-card">
+            <h4>GitHub</h4>
+            <p>Version control and project hosting</p>
+          </a>
+          <a href="#" class="link-card">
+            <h4>CodePen</h4>
+            <p>Front-end development playground</p>
+          </a>
+          <a href="#" class="link-card">
+            <h4>MDN Web Docs</h4>
+            <p>Complete web technology reference</p>
+          </a>
+          <a href="#" class="link-card">
+            <h4>LeetCode</h4>
+            <p>Practice coding problems</p>
+          </a>
+          <a href="#" class="link-card">
+            <h4>HackerRank</h4>
+            <p>Learn and practice programming</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+      ⬆
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <ul class="social-links">
+              <li>
+                <a href="#facebook" aria-label="Facebook"
+                  ><i class="fab fa-facebook"></i> Facebook</a
+                >
+              </li>
+              <li>
+                <a href="#twitter" aria-label="Twitter"
+                  ><i class="fab fa-twitter"></i> Twitter</a
+                >
+              </li>
+              <li>
+                <a href="#instagram" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i> Instagram</a
+                >
+              </li>
+              <li>
+                <a href="#linkedin" aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin"></i> LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p><i class="fas fa-envelope"></i> Email: info@cisclub.edu</p>
+            <p><i class="fas fa-phone"></i> Phone: (555) 123-4567</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 CIS Club. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
